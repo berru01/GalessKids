@@ -1,0 +1,187 @@
+.action-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+
+
+.estado-activo{
+    background:#DCFCE7;
+    color:#15803D;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.estado-inactivo{
+    background:#FEE2E2;
+    color:#DC2626;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.btn-estado{
+    text-decoration:none;
+    background:#DC2626;
+    color:white;
+    padding:8px 10px;
+    border-radius:6px;
+}
+
+.btn-editar{
+
+    background:#F39C12;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+.btn-eliminar{
+
+    background:#E74C3C;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+
+
+
+.form-group{
+
+    margin-bottom:15px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    font-weight:600;
+}
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:8px;
+}
+
+
+/* CANCELAR*/
+.form-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.btn-cancela{
+    text-decoration:none;
+    background:#64748B;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:600;
+    text-align:center;
+}
+
+.btn-cancela:hover{
+    background:#475569;
+}
+
+
+/*ESTILOS CERRAR*/
+.close{
+    text-decoration:none;
+    font-size:28px;
+    color:#dc3545;
+    font-weight:bold;
+}
+
+
+/* BUSCAR POR NOMBRE*/
+.search-container{
+    margin-bottom:20px;
+}
+
+.search-container form{
+    display:flex;
+    gap:10px;
+}
+
+.search-container input{
+    width:300px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.btn-buscar{
+    background:#4A90E2;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/*PAGINACION*/
+.pagination{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:8px;
+}
+
+.pagination a{
+    text-decoration:none;
+    padding:10px 15px;
+    background:#E2E8F0;
+    border-radius:8px;
+    color:#333;
+}
+
+.pagination a:hover{
+    background:#4A90E2;
+    color:white;
+}
+
+.active-page{
+    background:#4A90E2 !important;
+    color:white !important;
+}
+
+/*MOSTRAR TODO*/
+.btn-limpiar{
+    background:#64748B;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+}
+

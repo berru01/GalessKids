@@ -1,0 +1,56 @@
+.admin-card{
+
+    background:#fff;
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.admin-card h5{
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.admin-card .form-label{
+
+    font-weight:600;
+
+    color:#444;
+
+}
+
+.admin-card textarea{
+
+    resize:none;
+
+}
+
+.admin-card .btn{
+
+    padding:10px 28px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+}
+
+
+.action-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    text-decoration: none;
+}

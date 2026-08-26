@@ -1,0 +1,506 @@
+.detalle-compra{
+    margin-bottom:20px;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.totales-ver{
+    margin-top:25px;
+    display:flex;
+    justify-content:flex-end;
+    gap:30px;
+    font-size:16px;
+    font-weight:600;
+}
+
+.anulacion-box{
+    margin-top:25px;
+    padding:15px;
+    background:#FEE2E2;
+    border-radius:10px;
+    border-left:5px solid #DC2626;
+}
+
+
+/* CANCELAR*/
+.form-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.btn-cancelar{
+    text-decoration:none;
+    background:#64748B;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:600;
+    text-align:center;
+}
+
+.btn-cancelar:hover{
+    background:#475569;
+}
+
+
+
+
+
+/*==================================================
+    CONTENEDOR
+==================================================*/
+
+.form-container{
+    padding:25px;
+}
+
+/*==================================================
+    TARJETA DE INFORMACIÓN
+==================================================*/
+
+.detalle-compra{
+
+    background:#F8FAFC;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+}
+
+/*==================================================
+    GRID
+==================================================*/
+
+.info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:18px;
+
+}
+
+.info-grid div{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #EEF2F7;
+
+}
+
+/*==================================================
+    TABLA
+==================================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+table thead{
+
+    background:#F8FAFC;
+
+}
+
+table th{
+
+    padding:14px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    border-bottom:1px solid #E5E7EB;
+
+}
+
+table td{
+
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:1px solid #EEF2F7;
+
+}
+
+/*==================================================
+    ESTADOS
+==================================================*/
+
+.estado-activo{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-weight:600;
+
+}
+
+.estado-inactivo{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+    TOTALES
+==================================================*/
+
+.totales-ver{
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:40px;
+
+    font-size:17px;
+
+    font-weight:700;
+
+}
+
+/*==================================================
+    ANULACIÓN
+==================================================*/
+
+.anulacion-box{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    border-left:5px solid #DC2626;
+
+    background:#FEF2F2;
+
+    border-radius:10px;
+
+}
+
+/*==================================================
+    BOTÓN
+==================================================*/
+
+.form-buttons{
+
+    margin-top:30px;
+
+}
+
+.btn-cancelar{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#64748B;
+
+    color:white;
+
+    padding:12px 24px;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.btn-cancelar:hover{
+
+    background:#475569;
+
+    color:white;
+
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+    .totales-ver{
+
+        flex-direction:column;
+
+        align-items:flex-end;
+
+        gap:10px;
+
+    }
+
+}
+
+
+
+
+
+/*==============================
+  HEADER REVISAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAR
+==============================*/
+
+.dashboard-header{
+    margin-bottom:25px;
+}
+
+.dashboard-header h1{
+    font-size:28px;
+    color:#1e293b;
+}
+
+.dashboard-header p{
+    color:#64748b;
+}
+
+
+/*==============================
+  CARD
+==============================*/
+
+.dashboard-card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+
+/*==============================
+  TITULOS
+==============================*/
+
+.dashboard-card h2{
+    color:#334155;
+    margin-bottom:15px;
+}
+
+
+/*==============================
+  TABLAS
+==============================*/
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#f8fafc;
+    padding:12px;
+    border:1px solid #e2e8f0;
+    text-align:left;
+}
+
+table td{
+    padding:12px;
+    border:1px solid #e2e8f0;
+}
+
+table tbody tr:hover{
+    background:#f8fafc;
+}
+
+
+/*==============================
+  TABLA RESPONSIVE
+==============================*/
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+
+/*==============================
+  TABLA DETALLE
+==============================*/
+
+.tabla-detalle th{
+    width:220px;
+}
+
+
+/*==============================
+  RESUMEN
+==============================*/
+
+.resumen-venta{
+    width:350px;
+    margin-left:auto;
+}
+
+
+/*==============================
+  ESTADOS
+==============================*/
+
+.estado-activo{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.estado-inactivo{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.estado-pendiente{
+
+    background:#FEF3C7;
+
+    color:#92400E;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+
+/*==============================
+  BOTONES
+==============================*/
+
+.acciones{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+}
+
+.action-btn,
+.btn-pdf{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.action-btn{
+
+    background:#6366f1;
+}
+
+.action-btn:hover{
+
+    background:#4f46e5;
+}
+
+.btn-pdf{
+
+    background:#dc2626;
+}
+
+.btn-pdf:hover{
+
+    background:#b91c1c;
+}
+
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:768px){
+
+    .dashboard-card{
+
+        padding:20px;
+    }
+
+    .resumen-venta{
+
+        width:100%;
+    }
+
+    .acciones{
+
+        flex-direction:column;
+    }
+
+    .action-btn,
+    .btn-pdf{
+
+        width:100%;
+    }
+}

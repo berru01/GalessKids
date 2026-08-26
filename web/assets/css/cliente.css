@@ -1,0 +1,66 @@
+.cuenta-header{
+    background: linear-gradient(135deg,#4b84d6,#f06c9b);
+    color:white;
+    border-radius:15px;
+    padding:30px;
+    margin-top:30px;
+    box-shadow:0 4px 20px rgba(0,0,0,.1);
+}
+
+.avatar{
+    width:90px;
+    height:90px;
+    background:white;
+    color:#4b84d6;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+}
+
+/* Tarjetas */
+
+.resumen-card{
+    background:white;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.resumen-card:hover{
+    transform:translateY(-4px);
+}
+
+.icono{
+    font-size:35px;
+    color:#f06c9b;
+}
+
+/* Tabla */
+
+.table{
+    background:white;
+}
+
+.estado{
+    border-radius:30px;
+    padding:6px 15px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.entregado{
+    background:#d1fae5;
+    color:#065f46;
+}
+
+.proceso{
+    background:#fef3c7;
+    color:#92400e;
+}
+
+.card{
+    margin: 20px
+}

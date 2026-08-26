@@ -1,0 +1,277 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#F8FAFC;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.top-bar{
+    background:#ffffff;
+    border-bottom:1px solid #ddd;
+    padding:10px;
+}
+
+.top-bar .container{
+    display:flex;
+    justify-content:space-between;
+}
+
+.main-header{
+    background:#fff;
+    padding:20px 0;
+}
+
+.main-header .container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo a{
+    text-decoration:none;
+    font-size:40px;
+    font-weight:bold;
+    color:#4A90E2;
+}
+
+.logo span{
+    color:#FF6B9D;
+}
+
+.search-category select{
+    width:180px;
+    height:50px;
+    border:none;
+    border-radius:10px;
+}
+
+.search-box{
+    display:flex;
+    width:600px;
+}
+
+.search-box input{
+    flex:1;
+    padding:15px;
+    border:1px solid #ddd;
+    /*border-radius: 5px;*/
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#FF6B9D;
+    color:white;
+    /*border-radius: 5px;*/
+}
+
+.cart{
+    position:relative;
+    font-size:25px;
+}
+
+.badge-cart{
+    position:absolute;
+    top:-10px;
+    right:-10px;
+    background:red;
+    color:white;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    text-align:center;
+}
+
+.navbar-kids{
+    background:#c8c6c3;
+}
+
+.navbar-kids ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+.navbar-kids li{
+    padding:18px;
+}
+
+.navbar-kids a{
+    color:white;
+    /*color: #474744;*/
+    text-decoration:none;
+    font-weight:600;
+}
+
+.hero{
+    margin-top:30px;
+}
+
+.container-home{
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:25px;
+}
+
+.sidebar{
+    width:280px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+.sidebar h3{
+    color:#FF6B9D;
+    margin-bottom:20px;
+}
+
+.sidebar li{
+    list-style:none;
+    padding:12px;
+    cursor:pointer;
+}
+
+.banner{
+    flex:1;
+    position:relative;
+}
+
+.banner img{
+    width:100%;
+    border-radius:15px;
+}
+
+.banner-content{
+    position:absolute;
+    top:30%;
+    left:50px;
+    color:white;
+}
+
+.banner-content h1{
+    font-size:48px;
+}
+
+.banner-content p{
+    margin:15px 0;
+    font-size:20px;
+}
+
+.banner-content button{
+    background:#FFB84D;
+    border:none;
+    padding:15px 30px;
+    border-radius:10px;
+    color:white;
+    font-size:18px;
+}
+
+
+/* Estilos Generales del Footer */
+.main-footer {
+    background-color: #f7f9fc; /* Fondo claro y limpio */
+    color: #4a4a4a;
+    padding: 40px 20px 10px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-top: 4px solid #ffb6c1; /* Detalle rosa pastel */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.footer-section h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.footer-section.about .footer-logo {
+    font-size: 1.6rem;
+    color: #ff6b81; /* Color alegre para la marca */
+    font-weight: bold;
+}
+
+.footer-section p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Enlaces */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #57606f;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #ff6b81;
+}
+
+/* Redes Sociales */
+.social-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-color: #ffb6c1;
+    color: white;
+    text-align: center;
+    line-height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-top: 15px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+    background-color: #ff6b81;
+}
+
+/* Iconos de Contacto */
+.contact p i {
+    color: #45aaf2; /* Celeste infantil para los iconos */
+    margin-right: 10px;
+}
+
+/* Barra Inferior */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+    font-size: 0.85rem;
+    color: #a4b0be;
+}
+
+
+
+
+
+
+
+
+

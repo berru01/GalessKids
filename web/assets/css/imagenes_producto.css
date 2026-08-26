@@ -1,0 +1,616 @@
+/*.action-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+
+
+.estado-activo{
+    background:#DCFCE7;
+    color:#15803D;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.estado-inactivo{
+    background:#FEE2E2;
+    color:#DC2626;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.btn-estado{
+    text-decoration:none;
+    background:#DC2626;
+    color:white;
+    padding:8px 10px;
+    border-radius:6px;
+}
+
+.btn-editar{
+
+    background:#F39C12;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+.btn-eliminar{
+
+    background:#E74C3C;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+
+
+/* MODAL */
+
+/*.modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:1000;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.5);
+
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+
+    background:white;
+
+    width:500px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+    animation:showModal .3s ease;
+}
+
+@keyframes showModal{
+
+    from{
+        transform:translateY(-20px);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+.modal-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.close{
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    color:#64748B;
+}
+
+.close:hover{
+
+    color:#E74C3C;
+}
+
+.form-group{
+
+    margin-bottom:15px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    font-weight:600;
+}
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:8px;
+}
+
+
+/* CANCELAR*/
+/*.form-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.btn-cancela{
+    text-decoration:none;
+    background:#64748B;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:600;
+    text-align:center;
+}
+
+.btn-cancela:hover{
+    background:#475569;
+}
+
+
+/*ESTILOS CERRAR*/
+.close{
+    text-decoration:none;
+    font-size:28px;
+    color:#dc3545;
+    font-weight:bold;
+}
+
+
+/* BUSCAR POR NOMBRE*/
+/*.search-container{
+    margin-bottom:20px;
+}
+
+.search-container form{
+    display:flex;
+    gap:10px;
+}
+
+.search-container input{
+    width:300px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.btn-buscar{
+    background:#4A90E2;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/*PAGINACION*/
+/*.pagination{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:8px;
+}
+
+.pagination a{
+    text-decoration:none;
+    padding:10px 15px;
+    background:#E2E8F0;
+    border-radius:8px;
+    color:#333;
+}
+
+.pagination a:hover{
+    background:#4A90E2;
+    color:white;
+}
+
+.active-page{
+    background:#4A90E2 !important;
+    color:white !important;
+}
+
+/*MOSTRAR TODO*/
+/*.btn-limpiar{
+    background:#64748B;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+/*NUEVOS ESTILOS*/
+/*.marca-toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    padding:25px;
+    border-bottom:1px solid #f1f5f9;
+}
+
+.acciones{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table th{
+    font-weight:600;
+}
+
+.table-responsive{
+    padding:20px;
+}
+
+.action-btn{
+    background:#6366f1;
+    color:white;
+    font-weight:600;
+}
+
+.action-btn:hover{
+    opacity:.9;
+}
+
+.btn-buscar{
+    background:#6366f1;
+}
+
+.btn-limpiar{
+    background:#64748B;
+}
+
+.pagination{
+    padding:25px;
+}*/
+
+.action-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    text-decoration: none;
+}
+
+.estado-activo{
+    background:#DCFCE7;
+    color:#15803D;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.estado-inactivo{
+    background:#FEE2E2;
+    color:#DC2626;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.btn-estado{
+    text-decoration:none;
+    background:#DC2626;
+    color:white;
+    padding:8px 10px;
+    border-radius:6px;
+}
+
+.btn-editar{
+
+    background:#F39C12;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+.btn-eliminar{
+
+    background:#E74C3C;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+
+/* MODAL */
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:1000;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.5);
+
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+
+    background:white;
+
+    width:500px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+    animation:showModal .3s ease;
+}
+
+@keyframes showModal{
+
+    from{
+        transform:translateY(-20px);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+.modal-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.close{
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    color:#64748B;
+}
+
+.close:hover{
+
+    color:#E74C3C;
+}
+
+.form-group{
+
+    margin-bottom:15px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    font-weight:600;
+}
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:8px;
+}
+
+/* CANCELAR*/
+.form-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.btn-cancela{
+    text-decoration:none;
+    background:#64748B;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:600;
+    text-align:center;
+}
+
+.btn-cancela:hover{
+    background:#475569;
+}
+
+/*ESTILOS CERRAR*/
+.close{
+    text-decoration:none;
+    font-size:28px;
+    color:#dc3545;
+    font-weight:bold;
+}
+
+
+/* BUSCAR POR NOMBRE*/
+.search-container{
+    margin-bottom:20px;
+}
+
+.search-container form{
+    display:flex;
+    gap:10px;
+}
+
+.search-container input{
+    width:300px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.btn-buscar{
+    background:#4A90E2;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/*PAGINACION*/
+.pagination{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:8px;
+}
+
+.pagination a{
+    text-decoration:none;
+    padding:10px 15px;
+    background:#E2E8F0;
+    border-radius:8px;
+    color:#333;
+}
+
+.pagination a:hover{
+    background:#6366f1;
+    color:white;
+}
+
+.active-page{
+    background:#6366f1 !important;
+    color:white !important;
+}
+
+/*MOSTRAR TODO*/
+.btn-limpiar{
+    background:#64748B;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+
+.marca-toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    padding:25px;
+    border-bottom:1px solid #f1f5f9;
+}
+
+.acciones{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table th{
+    font-weight:600;
+}
+
+.table-responsive{
+    padding:20px;
+}
+
+.action-btn{
+    background:#6366f1;
+    color:white;
+    font-weight:600;
+}
+
+.action-btn:hover{
+    opacity:.9;
+}
+
+.btn-buscar{
+    background:#6366f1;
+}
+
+.btn-limpiar{
+    background:#64748B;
+}
+
+.pagination{
+    padding:25px;
+}

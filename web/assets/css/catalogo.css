@@ -1,0 +1,208 @@
+/*=========================================
+    CATALOGO DE PRODUCTOS
+=========================================*/
+
+body{
+
+    background:#f8f9fa;
+
+}
+
+/*-----------------------------------------
+    SIDEBAR
+------------------------------------------*/
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+}
+
+.card h5,
+.card h6{
+
+    color:#444;
+
+}
+
+.form-check{
+
+    margin-bottom:8px;
+
+}
+
+.form-check-input{
+
+    cursor:pointer;
+
+}
+
+.form-check-label{
+
+    cursor:pointer;
+
+    color:#555;
+
+}
+
+.form-range{
+
+    cursor:pointer;
+
+}
+
+/*-----------------------------------------
+    TITULO
+------------------------------------------*/
+
+.titulo-resultados{
+
+    font-weight:700;
+
+    color:#333;
+
+}
+
+.text-muted{
+
+    font-size:.95rem;
+
+}
+
+/*-----------------------------------------
+    ORDENAR
+------------------------------------------*/
+
+.form-select{
+
+    border-radius:10px;
+
+}
+
+/*-----------------------------------------
+    TARJETAS
+------------------------------------------*/
+
+.producto-card{
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.30s;
+
+}
+
+.producto-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.producto-img{
+
+    height:260px;
+
+    object-fit:cover;
+
+    background:#fff;
+
+}
+
+/*-----------------------------------------
+    NOMBRE
+------------------------------------------*/
+
+.producto-card h6{
+
+    font-size:1rem;
+
+    min-height:48px;
+
+    color:#333;
+
+    font-weight:600;
+
+}
+
+/*-----------------------------------------
+    PRECIO
+------------------------------------------*/
+
+.precio{
+
+    color:#ff9800;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+/*-----------------------------------------
+    BOTON
+------------------------------------------*/
+
+.btn-warning{
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.30s;
+
+}
+
+.btn-warning:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/*-----------------------------------------
+    FILTROS
+------------------------------------------*/
+
+.card-body hr{
+
+    margin-top:10px;
+
+    margin-bottom:18px;
+
+}
+
+.card-body h6{
+
+    margin-top:18px;
+
+    margin-bottom:12px;
+
+}
+
+/*-----------------------------------------
+    RESPONSIVE
+------------------------------------------*/
+
+@media(max-width:991px){
+
+    .producto-img{
+
+        height:220px;
+
+    }
+
+}
+
+@media(max-width:767px){
+
+    .producto-img{
+
+        height:250px;
+
+    }
+
+}

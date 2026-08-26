@@ -1,0 +1,229 @@
+/*==============================
+  HEADER
+==============================*/
+
+.dashboard-header{
+    margin-bottom:25px;
+}
+
+.dashboard-header h1{
+    font-size:28px;
+    color:#1e293b;
+}
+
+.dashboard-header p{
+    color:#64748b;
+}
+
+
+/*==============================
+  CARD
+==============================*/
+
+.dashboard-card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+
+/*==============================
+  TITULOS
+==============================*/
+
+.dashboard-card h2{
+    color:#334155;
+    margin-bottom:15px;
+}
+
+
+/*==============================
+  TABLAS
+==============================*/
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#f8fafc;
+    padding:12px;
+    border:1px solid #e2e8f0;
+    text-align:left;
+}
+
+table td{
+    padding:12px;
+    border:1px solid #e2e8f0;
+}
+
+table tbody tr:hover{
+    background:#f8fafc;
+}
+
+
+/*==============================
+  TABLA RESPONSIVE
+==============================*/
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+
+/*==============================
+  TABLA DETALLE
+==============================*/
+
+.tabla-detalle th{
+    width:220px;
+}
+
+
+/*==============================
+  RESUMEN
+==============================*/
+
+.resumen-venta{
+    width:350px;
+    margin-left:auto;
+}
+
+
+/*==============================
+  ESTADOS
+==============================*/
+
+.estado-activo{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.estado-inactivo{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.estado-pendiente{
+
+    background:#FEF3C7;
+
+    color:#92400E;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+
+/*==============================
+  BOTONES
+==============================*/
+
+.acciones{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+}
+
+.action-btn,
+.btn-pdf{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.action-btn{
+
+    background:#6366f1;
+}
+
+.action-btn:hover{
+
+    background:#4f46e5;
+}
+
+.btn-pdf{
+
+    background:#dc2626;
+}
+
+.btn-pdf:hover{
+
+    background:#b91c1c;
+}
+
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:768px){
+
+    .dashboard-card{
+
+        padding:20px;
+    }
+
+    .resumen-venta{
+
+        width:100%;
+    }
+
+    .acciones{
+
+        flex-direction:column;
+    }
+
+    .action-btn,
+    .btn-pdf{
+
+        width:100%;
+    }
+}

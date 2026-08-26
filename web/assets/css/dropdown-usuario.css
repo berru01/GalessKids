@@ -1,0 +1,61 @@
+/* Dropdown del usuario */
+
+.dropdown-toggle{
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.dropdown-toggle::after{
+
+    margin-left:8px;
+
+}
+
+.dropdown-toggle:hover{
+
+    color:#ff9800 !important;
+
+}
+
+.dropdown-menu{
+
+    min-width:230px;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:8px 0;
+
+}
+
+.dropdown-item{
+
+    padding:10px 18px;
+
+    transition:.25s;
+
+}
+
+.dropdown-item i{
+
+    width:20px;
+
+}
+
+.dropdown-item:hover{
+
+    background:#fff4e5;
+
+    color:#ff9800;
+
+}
+
+.dropdown-divider{
+
+    margin:6px 0;
+
+}

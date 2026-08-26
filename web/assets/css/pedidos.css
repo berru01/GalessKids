@@ -1,0 +1,137 @@
+.action-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    text-decoration: none;
+}
+
+.estado-activo{
+    background:#DCFCE7;
+    color:#15803D;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.estado-inactivo{
+    background:#FEE2E2;
+    color:#DC2626;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.btn-editar{
+    background:#6366f1;
+    color:white;
+    padding:8px 12px;
+    border-radius:8px;
+}
+
+.btn-eliminar{
+    background:#E74C3C;
+    color:white;
+    padding:8px 12px;
+    border-radius:8px;
+}
+
+.search-container input{
+    width:300px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.pagination{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:8px;
+}
+
+.pagination a{
+    text-decoration:none;
+    padding:10px 15px;
+    background:#E2E8F0;
+    border-radius:8px;
+    color:#333;
+}
+
+.active-page{
+    background:#6366f1 !important;
+    color:white !important;
+}
+
+.btn-pdf{
+
+    background:#DC2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    text-decoration:none;
+}
+
+
+
+.marca-toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    padding:25px;
+    border-bottom:1px solid #f1f5f9;
+}
+
+.acciones{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table th{
+    font-weight:600;
+}
+
+.table-responsive{
+    padding:20px;
+}
+
+.action-btn{
+    background:#6366f1;
+    color:white;
+    font-weight:600;
+}
+
+.action-btn:hover{
+    opacity:.9;
+}
+
+.btn-buscar{
+    background:#6366f1;
+}
+
+.btn-limpiar{
+    background:#64748B;
+}
+
+.pagination{
+    padding:25px;
+}
+
+
+/*ULTIMOS ESILOS DE ESTADOS*/

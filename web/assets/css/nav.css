@@ -1,0 +1,250 @@
+:root {
+    --sidebar-width: 260px;
+    --primary-gradient: linear-gradient(135deg, #e91e63 0%, #9c27b0 50%, #673ab7 100%);
+    --card-blue: #6366f1;
+    --card-pink: #ec4899;
+    --card-green: #10b981;
+    --card-orange: #f59e0b;
+    
+    /* Colores por defecto (Modo Claro) */
+
+    --bg-color: #ffffff;
+    --text-color: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/*TEMA*/
+
+/* Colores para el Modo Oscuro */
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+}
+
+/* Aplica las variables a las etiquetas principales */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s; /* Transición suave */
+}
+
+
+
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: var(--sidebar-width);
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    z-index: 1000;
+    overflow-y: auto;
+    transition: transform 0.3s ease;
+}
+
+.sidebar-brand {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.sidebar-brand img {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.sidebar-brand h4 {
+    margin: 0;
+    font-weight: 700;
+    color: #374151;
+}
+
+.sidebar-profile {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.bi bi-power:hover{
+    background: #1ba703c7
+}
+
+.sidebar-profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.sidebar-profile h6 {
+    margin: 0;
+    font-weight: 600;
+    color: #374151;
+}
+
+.sidebar-profile p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.profile-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.profile-actions button {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    color: #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.profile-actions button:hover {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+/* Menú con Submenús */
+.nav-menu {
+    padding: 10px 0;
+    list-style: none;
+}
+
+.nav-item {
+    margin: 2px 0;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    color: #6b7280;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: var(--primary-gradient);
+    color: white;
+    margin: 0 10px;
+    border-radius: 10px;
+}
+
+.nav-link-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-link i:first-child {
+    font-size: 1.1rem;
+    width: 20px;
+}
+
+.nav-link .chevron {
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+.nav-link.expanded .chevron {
+    transform: rotate(90deg);
+}
+
+/* Submenú */
+.submenu {
+    list-style: none;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background: #f9fafb;
+}
+
+.submenu.show {
+    max-height: 500px;
+}
+
+.submenu .nav-link {
+    padding-left: 52px;
+    font-size: 0.9rem;
+}
+
+.submenu .nav-link:hover {
+    background: #e5e7eb;
+    color: #374151;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* ===== HEADER SUPERIOR xxxxxxxxx definir menu===== */
+
+
+.menu-toggle {
+    background: rgba(255,255,255,0.2);
+    border: none;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+
+
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1200px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+
+
+    /* .menu-toggle {
+         display: flex;
+     }*/
+
+
+}
+
+/*@media (max-width: 768px) {
+ 
+    
+    .header-nav {
+        display: none;
+    }
+}*/

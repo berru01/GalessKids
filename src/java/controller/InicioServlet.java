@@ -78,7 +78,6 @@ public class InicioServlet extends HttpServlet {
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
-        //processRequest(request, response);
 
     }
 
@@ -135,64 +134,7 @@ public class InicioServlet extends HttpServlet {
 
     }
 
-    /*private void buscarProductos(
-            HttpServletRequest request,
-            HttpServletResponse response)
-            throws ServletException, IOException {
 
-        String texto
-                = request.getParameter("texto");
-
-        String categoria
-                = request.getParameter("categoria");
-
-        if (texto == null) {
-
-            texto = "";
-
-        }
-
-        if (categoria == null
-                || categoria.isBlank()) {
-
-            categoria = "Todas";
-
-        }
-
-        //
-        MarcaDAO marcaDAO
-                = new MarcaDAO();
-
-        request.setAttribute(
-                "categorias",
-                categoriaDAO.listarActivas());
-
-        request.setAttribute(
-                "marcas",
-                marcaDAO.listar());
-
-        //
-        request.setAttribute(
-                "productos",
-                productoDAO.buscarWeb(
-                        texto,
-                        categoria));
-
-        request.setAttribute(
-                "textoBusqueda",
-                texto);
-
-        request.setAttribute(
-                "categoriaSeleccionada",
-                categoria);
-
-        request.getRequestDispatcher(
-                "/views/tienda/resultados-busqueda.jsp")
-                .forward(
-                        request,
-                        response);
-
-    }*/
     private void buscarProductos(
             HttpServletRequest request,
             HttpServletResponse response)

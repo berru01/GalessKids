@@ -72,7 +72,7 @@
                             <img src="${pageContext.request.contextPath}/assets/img/cart1.png" class="me-2">
                             <div>
                                 <p class="mb-1 small">Tendencias de moda 2026</p>
-                                <small><i class="bi bi-calendar"></i> 10 julio 2026</small>
+                                <small><i class="bi bi-calendar"></i> 10 Noviembre 2026</small>
                             </div>
                         </div>
 
@@ -80,7 +80,7 @@
                             <img src="${pageContext.request.contextPath}/assets/img/cart2.png" class="me-2">
                             <div>
                                 <p class="mb-1 small">Cómo combinar ropa</p>
-                                <small><i class="bi bi-calendar"></i> 05 julio 2026</small>
+                                    <small><i class="bi bi-calendar"></i> 05 Diciembre 2026</small>
                             </div>
                         </div>
 
